@@ -92,33 +92,33 @@ struct ImGui_ImplDX12_Texture
     ImGui_ImplDX12_Texture()    { memset((void*)this, 0, sizeof(*this)); }
 };
 
-struct ImGui_ImplDX12_Data
-{
-    ImGui_ImplDX12_InitInfo     InitInfo;
-    IDXGIFactory5*              pdxgiFactory;
-    ID3D12Device*               pd3dDevice;
-    ID3D12RootSignature*        pRootSignature;
-    ID3D12PipelineState*        pPipelineState;
-    ID3D12CommandQueue*         pCommandQueue;
-    bool                        commandQueueOwned;
-    DXGI_FORMAT                 RTVFormat;
-    DXGI_FORMAT                 DSVFormat;
-    ID3D12DescriptorHeap*       pd3dSrvDescHeap;
-    ID3D12Fence*                Fence;
-    UINT64                      FenceLastSignaledValue;
-    HANDLE                      FenceEvent;
-    UINT                        numFramesInFlight;
-    bool                        tearingSupport;
-    bool                        LegacySingleDescriptorUsed;
+// struct ImGui_ImplDX12_Data
+// {
+//     ImGui_ImplDX12_InitInfo     InitInfo;
+//     IDXGIFactory5*              pdxgiFactory;
+//     ID3D12Device*               pd3dDevice;
+//     ID3D12RootSignature*        pRootSignature;
+//     ID3D12PipelineState*        pPipelineState;
+//     ID3D12CommandQueue*         pCommandQueue;
+//     bool                        commandQueueOwned;
+//     DXGI_FORMAT                 RTVFormat;
+//     DXGI_FORMAT                 DSVFormat;
+//     ID3D12DescriptorHeap*       pd3dSrvDescHeap;
+//     ID3D12Fence*                Fence;
+//     UINT64                      FenceLastSignaledValue;
+//     HANDLE                      FenceEvent;
+//     UINT                        numFramesInFlight;
+//     bool                        tearingSupport;
+//     bool                        LegacySingleDescriptorUsed;
 
-    ID3D12CommandAllocator*     pTexCmdAllocator;
-    ID3D12GraphicsCommandList*  pTexCmdList;
-    ID3D12Resource*             pTexUploadBuffer;
-    UINT                        pTexUploadBufferSize;
-    void*                       pTexUploadBufferMapped;
+//     ID3D12CommandAllocator*     pTexCmdAllocator;
+//     ID3D12GraphicsCommandList*  pTexCmdList;
+//     ID3D12Resource*             pTexUploadBuffer;
+//     UINT                        pTexUploadBufferSize;
+//     void*                       pTexUploadBufferMapped;
 
-    ImGui_ImplDX12_Data()       { memset((void*)this, 0, sizeof(*this)); }
-};
+//     ImGui_ImplDX12_Data()       { memset((void*)this, 0, sizeof(*this)); }
+// };
 
 // Backend data stored in io.BackendRendererUserData to allow support for multiple Dear ImGui contexts
 // It is STRONGLY preferred that you use docking branch with multi-viewports (== single Dear ImGui context + multiple windows) instead of multiple Dear ImGui contexts.
